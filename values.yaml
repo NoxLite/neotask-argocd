@@ -1,0 +1,13 @@
+replicaCount: 1
+
+image:
+  repository: noxlite/neotask
+  tag: "latest"
+  pullPolicy: Always
+
+containerPort: 9001
+
+service:
+  type: NodePort
+  port: 8080
+  nodePort: 30082
